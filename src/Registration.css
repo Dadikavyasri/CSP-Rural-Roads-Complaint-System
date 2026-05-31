@@ -1,0 +1,59 @@
+/* Full page container */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: center;       /* horizontal center */
+  min-height: 90vh;
+  color: white;
+}
+
+/* Form box */
+.form-container form {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 35px 45px;
+  border-radius: 10px;
+  width: 380px;   /* slightly wider than login */
+  text-align: left;
+}
+
+/* Heading */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #fff;
+}
+
+/* Labels */
+.form-container label {
+  display: block;
+  margin: 10px 0 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Inputs */
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Button */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: green;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: darkgreen;
+}

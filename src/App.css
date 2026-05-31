@@ -1,0 +1,34 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+.full-background {
+  background-image: url('./image/csp.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+.content {
+  padding-top: 80px;
+  color: white;
+  text-align: center;
+}
+img{
+  width: 80px;
+  height: 60px;
+}
+.btn-custom-green {
+  background-color: #2e8b57; /* Customize as needed */
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn-custom-green:hover {
+  background-color: #276c46;
+}
