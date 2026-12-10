@@ -1,0 +1,51 @@
+.map-page {
+  padding: 1.5rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 1rem;
+}
+
+.map-page header {
+  text-align: center;
+}
+
+.complaint-map,
+.complaint-map .leaflet-container {
+  width: 100%;
+  height: min(65vh, 620px);
+  min-height: 340px;
+  border-radius: 0.75rem;
+  z-index: 0;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.map-legend i {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+}
+
+@media (max-width: 576px) {
+  .map-page {
+    padding: 1rem;
+  }
+
+  .complaint-map,
+  .complaint-map .leaflet-container {
+    min-height: 280px;
+  }
+}

@@ -1,7 +1,12 @@
 import React, { useState } from 'react';
 import "./Registration.css";
+import API_URL from './api';
+import { useTranslation } from 'react-i18next';
 
 export default function Registration() {
+  const { t } = useTranslation();
+  const [message, setMessage] = useState('');
+  const [submitting, setSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -16,12 +21,14 @@ export default function Registration() {
     e.preventDefault();
 
     if (formData.password !== formData.confirm) {
-      alert("Passwords do not match!");
+      setMessage(t('auth.passwordMismatch'));
       return;
     }
 
+    setSubmitting(true);
+    setMessage('');
     try {
-      const res = await fetch("http://localhost:8080/register", {
+      const res = await fetch(`${API_URL}/register`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -32,34 +39,41 @@ export default function Registration() {
       });
 
       const text = await res.text();
-      alert(text);
 
       if (res.ok) {
+        setMessage(t('auth.registrationSuccess'));
         setFormData({ name: "", email: "", password: "", confirm: "" });
+      } else {
+        setMessage(text.includes('User already exists')
+          ? t('auth.userExists')
+          : t('auth.registrationFailed'));
       }
     } catch (err) {
       console.error(err);
-      alert("Registration failed");
+      setMessage(t('auth.registrationFailed'));
+    } finally {
+      setSubmitting(false);
     }
   };
 
   return (
     <div className="form-container">
-      <h2>Register</h2>
+      <h2>{t('auth.registrationTitle')}</h2>
+      {message && <p role="status">{message}</p>}
       <form onSubmit={handleSubmit}>
-        <label>Name</label>
+        <label>{t('auth.name')}</label>
         <input type="text" name="name" value={formData.name} onChange={handleChange} required /><br />
 
-        <label>Email</label>
+        <label>{t('auth.email')}</label>
         <input type="email" name="email" value={formData.email} onChange={handleChange} required /><br />
 
-        <label>Password</label>
+        <label>{t('auth.password')}</label>
         <input type="password" name="password" value={formData.password} onChange={handleChange} required /><br />
 
-        <label>Confirm Password</label>
+        <label>{t('auth.confirmPassword')}</label>
         <input type="password" name="confirm" value={formData.confirm} onChange={handleChange} required /><br />
 
-        <button type="submit">Register</button>
+        <button type="submit" disabled={submitting}>{submitting ? t('complaints.submitting') : t('auth.registerButton')}</button>
       </form>
     </div>
   );

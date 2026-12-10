@@ -1,0 +1,104 @@
+.resolution-feedback-form,
+.resolution-feedback-summary {
+  box-sizing: border-box;
+  margin-top: 0.9rem;
+  padding: 0.85rem;
+  border: 1px solid rgba(25, 135, 84, 0.2);
+  border-radius: 0.65rem;
+  color: #212529;
+  background: rgba(248, 249, 250, 0.96);
+}
+
+.resolution-feedback-form h4 {
+  margin: 0 0 0.65rem;
+  font-size: 1rem;
+}
+
+.resolution-feedback-rating {
+  margin: 0 0 0.65rem;
+  padding: 0;
+  border: 0;
+}
+
+.resolution-feedback-rating legend {
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.resolution-feedback-stars {
+  display: flex;
+  gap: 0.15rem;
+}
+
+.resolution-feedback-star {
+  position: relative;
+  display: inline-flex;
+  cursor: pointer;
+}
+
+.resolution-feedback-star input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.resolution-feedback-star span {
+  color: #adb5bd;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.resolution-feedback-star span.is-selected {
+  color: #e0a800;
+}
+
+.resolution-feedback-star input:focus-visible + span {
+  outline: 2px solid #198754;
+  outline-offset: 2px;
+}
+
+.resolution-feedback-comment {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.resolution-feedback-comment textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 72px;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.45rem;
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+}
+
+.resolution-feedback-form > .btn {
+  width: 100%;
+}
+
+.resolution-feedback-error {
+  margin: 0 0 0.65rem;
+  color: #842029;
+  overflow-wrap: anywhere;
+}
+
+.resolution-feedback-summary {
+  overflow-wrap: anywhere;
+}
+
+.resolution-feedback-summary p {
+  margin: 0;
+}
+
+.resolution-feedback-summary p + p {
+  margin-top: 0.4rem;
+}

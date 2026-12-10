@@ -32,3 +32,42 @@ img{
 .btn-custom-green:hover {
   background-color: #276c46;
 }
+
+.admin-navbar .navbar-brand-link {
+  flex: 0 0 auto;
+  color: inherit;
+  white-space: nowrap;
+}
+
+.admin-navbar .navbar-brand-link:hover {
+  color: inherit;
+}
+
+@media (min-width: 992px) {
+  .admin-navbar .container-fluid {
+    flex-wrap: nowrap;
+  }
+
+  .admin-navbar .navbar-collapse {
+    min-width: 0;
+  }
+
+  .admin-navbar .admin-navbar-links {
+    flex-wrap: nowrap;
+  }
+
+  .admin-navbar .admin-navbar-links .nav-link,
+  .admin-navbar .navbar-text {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .admin-navbar .container-fluid {
+    flex-wrap: wrap;
+  }
+
+  .admin-navbar .navbar-collapse {
+    flex-basis: 100%;
+  }
+}

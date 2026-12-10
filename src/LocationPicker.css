@@ -1,0 +1,33 @@
+.location-picker {
+  margin-bottom: 1.25rem;
+}
+
+.location-picker-map {
+  height: 340px;
+  width: 100%;
+  border-radius: 0.6rem;
+  z-index: 0;
+}
+
+.location-picker-marker {
+  background: #198754;
+  border: 3px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  transform: rotate(-45deg);
+}
+
+.location-picker-marker span {
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 6px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+@media (max-width: 576px) {
+  .location-picker-map {
+    height: 280px;
+  }
+}

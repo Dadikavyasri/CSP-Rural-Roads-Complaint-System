@@ -48,3 +48,14 @@
 .status.resolved {
   color: green;
 }
+
+@media (max-width: 576px) {
+  .submitted-overlay {
+    padding: 1.25rem;
+  }
+
+  .complaint-card {
+    width: 100%;
+    max-width: 360px;
+  }
+}

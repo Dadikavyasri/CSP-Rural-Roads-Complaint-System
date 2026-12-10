@@ -11,6 +11,39 @@
   background-repeat: no-repeat;
 }
 
+.about-page {
+  display: flex;
+  min-height: 85vh;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 5vw, 2.5rem);
+  color: #fff;
+  text-align: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.about-copy {
+  width: min(100%, 850px);
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.about-copy h2 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.6rem, 5vw, 2rem);
+  font-weight: 700;
+}
+
+.about-copy p {
+  margin-bottom: 1rem;
+  font-size: clamp(1rem, 3.5vw, 1.125rem);
+  line-height: 1.7;
+}
+
 .about-content {
   background-color: rgba(0, 0, 0, 0.6);
   padding: 40px;

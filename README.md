@@ -51,6 +51,14 @@ Poor road conditions in rural areas often lead to transportation difficulties an
 - Git
 - GitHub
 
+## Development Configuration
+
+- Copy `backend/.env.example` to `backend/.env` and set your MySQL connection values, backend port, `JWT_SECRET`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD`.
+- From `backend/`, run `npm.cmd run migrate` to safely apply pending numbered migrations to the `student` database.
+- From `backend/`, run `npm.cmd run create-admin` to create or promote the configured administrator account.
+- Start the backend from `backend/` with `npm.cmd start`.
+- Start the React frontend from the project root with `npm.cmd start`. Set `REACT_APP_API_URL` when the backend is not at `http://localhost:8080`.
+
 ---
 
 ## 📂 Project Structure

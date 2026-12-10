@@ -1,0 +1,380 @@
+.admin-dashboard {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: clamp(1rem, 2.4vw, 2rem);
+  border-radius: 1rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.62);
+}
+
+.admin-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.admin-heading-copy {
+  min-width: 0;
+}
+
+.admin-heading h1 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+}
+
+.admin-heading-copy p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.admin-priority-formula {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-left: 4px solid #28a745;
+  border-radius: 0.65rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 0.9rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.admin-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(220px, 260px);
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.admin-chart {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: auto;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  border-radius: 0.75rem;
+  color: #212529;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.admin-chart h2 {
+  margin: 0 0 0.55rem;
+  font-size: 1.05rem;
+}
+
+.admin-chart > p {
+  margin: 0;
+}
+
+.admin-chart-row {
+  display: grid;
+  grid-template-columns: minmax(85px, 1fr) minmax(65px, 2fr) auto;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.45rem 0;
+  font-size: 0.87rem;
+  overflow-wrap: anywhere;
+}
+
+.admin-chart-row > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-chart-track {
+  height: 0.7rem;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #e9ecef;
+}
+
+.admin-chart-bar {
+  height: 100%;
+  min-width: 2px;
+  border-radius: inherit;
+  background: #198754;
+}
+
+.admin-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+  align-items: end;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 0.75rem;
+  color: #212529;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.admin-filters label,
+.admin-status-form label {
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.admin-filter-control {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.45rem;
+  color: #212529;
+  background-color: #fff;
+  font: inherit;
+}
+
+.admin-message {
+  margin: 0 0 0.85rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.5rem;
+}
+
+.admin-message.error {
+  color: #842029;
+  background: #f8d7da;
+}
+
+.admin-message.success {
+  color: #0f5132;
+  background: #d1e7dd;
+}
+
+.admin-complaints {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.admin-complaint {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 290px);
+  align-items: start;
+  gap: 1rem;
+  min-width: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 0.75rem;
+  color: #212529;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.admin-complaint-main {
+  min-width: 0;
+}
+
+.admin-complaint-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.admin-complaint-id {
+  margin: 0;
+  padding: 0.3rem 0.55rem;
+  border-radius: 0.45rem;
+  color: #fff;
+  background: #174c34;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.admin-status-badge,
+.admin-severity-badge,
+.admin-priority-badge {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.admin-status-badge {
+  color: #0f5132;
+  background: #d1e7dd;
+}
+
+.admin-severity-badge {
+  color: #664d03;
+  background: #fff3cd;
+}
+
+.admin-priority-badge {
+  color: #055160;
+  background: #cff4fc;
+}
+
+.admin-complaint-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0.8rem;
+  min-width: 0;
+}
+
+.admin-complaint-content.has-photo {
+  grid-template-columns: minmax(0, 1fr) 126px;
+}
+
+.admin-complaint-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem 0.8rem;
+  min-width: 0;
+  margin: 0;
+}
+
+.admin-meta-row {
+  display: grid;
+  grid-template-columns: minmax(75px, auto) minmax(0, 1fr);
+  align-content: start;
+  gap: 0.35rem;
+  min-width: 0;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 0.84rem;
+}
+
+.admin-meta-row dt {
+  color: #495057;
+  font-weight: 700;
+}
+
+.admin-meta-row dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-description-row {
+  grid-column: 1 / -1;
+}
+
+.admin-complaint-photo-link {
+  display: block;
+  width: 126px;
+  max-width: 100%;
+  margin-top: 0.25rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: #e9ecef;
+}
+
+.admin-complaint-image {
+  display: block;
+  width: 100%;
+  height: 92px;
+  object-fit: cover;
+}
+
+.admin-status-form {
+  display: grid;
+  align-content: start;
+  gap: 0.65rem;
+  min-width: 0;
+  padding: 0.8rem;
+  border: 1px solid #e9ecef;
+  border-radius: 0.65rem;
+  background: #f8f9fa;
+}
+
+.admin-status-form select,
+.admin-status-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+.admin-status-form select {
+  min-height: 42px;
+  background-color: #fff;
+}
+
+.admin-status-form textarea {
+  min-height: 72px;
+  resize: vertical;
+  font-size: 0.9rem;
+}
+
+.admin-update-button {
+  width: 100%;
+  min-height: 42px;
+  font-weight: 600;
+}
+
+@media (max-width: 991.98px) {
+  .admin-dashboard {
+    padding: 1rem;
+  }
+
+  .admin-heading {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .admin-priority-formula {
+    max-width: 680px;
+  }
+
+  .admin-charts {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: minmax(190px, 240px);
+  }
+
+  .admin-filters {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.7rem;
+  }
+
+  .admin-complaint {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .admin-complaint-content.has-photo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-complaint-meta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-description-row {
+    grid-column: auto;
+  }
+
+  .admin-complaint-photo-link {
+    width: 148px;
+  }
+}

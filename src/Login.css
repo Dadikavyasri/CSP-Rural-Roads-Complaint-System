@@ -57,3 +57,8 @@
 .form-container button:hover {
   background: darkgreen;
 }
+
+.form-container form {
+  box-sizing: border-box;
+  max-width: calc(100vw - 2rem);
+}

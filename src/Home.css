@@ -46,3 +46,85 @@
   background-color: white;
   color: #000;
 }
+
+@media (max-width: 576px) {
+  .home-banner {
+    min-height: 70vh;
+    height: auto;
+    padding: 3rem 1rem;
+  }
+
+  .home-banner h1 {
+    font-size: clamp(2rem, 9vw, 2.7rem);
+  }
+
+  .home-banner .btn {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}
+
+.home-scorecard {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  margin: 1.5rem auto 2rem;
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 0.9rem;
+  color: #212529;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+}
+
+.home-scorecard-heading h2 {
+  margin: 0 0 0.35rem;
+  color: #174c34;
+}
+
+.home-scorecard-heading p {
+  margin: 0 0 1rem;
+  color: #495057;
+}
+
+.home-scorecard-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.home-scorecard-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.home-scorecard-table th,
+.home-scorecard-table td {
+  padding: 0.7rem 0.75rem;
+  border-bottom: 1px solid #dee2e6;
+  vertical-align: middle;
+}
+
+.home-scorecard-table thead th {
+  color: #174c34;
+  background: #e9f4ed;
+  font-size: 0.9rem;
+}
+
+.home-scorecard-table tbody tr:last-child th,
+.home-scorecard-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 576px) {
+  .home-scorecard {
+    margin: 1rem auto 1.5rem;
+  }
+
+  .home-scorecard-table th,
+  .home-scorecard-table td {
+    padding: 0.6rem;
+  }
+}

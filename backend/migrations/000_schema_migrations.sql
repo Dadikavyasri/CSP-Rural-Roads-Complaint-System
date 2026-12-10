@@ -1,0 +1,6 @@
+USE student;
+
+CREATE TABLE IF NOT EXISTS schema_migrations (
+  migration_name VARCHAR(255) NOT NULL PRIMARY KEY,
+  applied_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
