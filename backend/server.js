@@ -39,9 +39,9 @@ const db = mysql.createPool({
   port: Number(process.env.DB_PORT || 3306),
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
-  database: process.env.DB_NAME
+  database: process.env.DB_NAME,
+  ssl: process.env.DB_SSL === 'false' ? undefined : { rejectUnauthorized: false }
 });
-
 const jwtSecret = process.env.JWT_SECRET;
 if (!jwtSecret || jwtSecret.length < 32) {
   throw new Error('JWT_SECRET must be at least 32 characters in backend/.env');
@@ -712,7 +712,7 @@ app.use((err, req, res, next) => {
   next();
 });
 
-const port = Number(process.env.SERVER_PORT || 8080);
+const port = Number(process.env.PORT || process.env.SERVER_PORT || 8080);
 app.listen(port, () => {
   console.log(`Backend running on port ${port}`);
 });

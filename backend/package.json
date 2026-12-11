@@ -14,7 +14,6 @@
   "license": "ISC",
   "dependencies": {
     "axios": "^1.12.2",
-    "bcrypt": "^6.0.0",
     "bcryptjs": "^3.0.2",
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
@@ -22,11 +21,7 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.3",
     "multer": "^2.1.1",
-    "mysql": "^2.18.1",
-    "mysql2": "^3.15.2",
-    "node": "^24.10.0",
-    "nodemon": "^3.1.10",
-    "server.js": "^1.0.0"
+    "mysql2": "^3.15.2"
   },
   "keywords": []
 }
